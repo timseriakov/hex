@@ -1727,6 +1727,7 @@ mod tests {
             ("com.tdesktop.Telegram", "ru.keepcoder.Telegram"),
             ("com.tdesktop.Telegram.helper", "ru.keepcoder.Telegram"),
             ("org.telegram.desktop", "ru.keepcoder.Telegram"),
+            ("me.paolino.fastsapp", "me.paolino.fastsapp"),
             ("com.tencent.xinWeChat", "com.tencent.xinWeChat"),
             ("jp.naver.line.mac", "jp.naver.line.mac"),
             ("com.webex.meetingmanager", "com.webex.meetingmanager"),
@@ -1764,6 +1765,10 @@ mod tests {
         assert_eq!(
             canonical_application_name("ru.keepcoder.Telegram"),
             Some("Telegram")
+        );
+        assert_eq!(
+            canonical_application_name("me.paolino.fastsapp"),
+            Some("ZapFast")
         );
         assert_eq!(
             canonical_application_name("jp.naver.line.mac"),

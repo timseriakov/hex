@@ -306,9 +306,10 @@ pub const KNOWN_MEETING_PROVIDERS: [(&str, &str); 8] = [
 ];
 
 /// The other call services Hex names and offers, by the same provider keys.
-pub const MORE_MEETING_PROVIDERS: [(&str, &str); 41] = [
+pub const MORE_MEETING_PROVIDERS: [(&str, &str); 42] = [
     ("org.whispersystems.signal-desktop", "Signal"),
     ("ru.keepcoder.Telegram", "Telegram"),
+    ("me.paolino.fastsapp", "ZapFast"),
     ("com.tencent.xinWeChat", "WeChat"),
     ("jp.naver.line.mac", "LINE"),
     ("com.webex.meetingmanager", "Webex"),

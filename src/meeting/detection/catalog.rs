@@ -95,6 +95,7 @@ pub enum MeetingSource {
     Gong,
     CoderPad,
     Karat,
+    ZapFast,
 }
 
 impl MeetingSource {
@@ -153,6 +154,7 @@ impl MeetingSource {
             Self::Gong => "Gong",
             Self::CoderPad => "CoderPad",
             Self::Karat => "Karat",
+            Self::ZapFast => "ZapFast",
         }
     }
 
@@ -219,6 +221,7 @@ pub(super) fn requires_long_stability(source: MeetingSource, site: Option<&str>)
             | MeetingSource::Zalo
             | MeetingSource::Roam
             | MeetingSource::GoogleChat
+            | MeetingSource::ZapFast
     )
 }
 
@@ -234,6 +237,7 @@ pub(super) fn desktop_call_app(canonical_bundle: &str) -> Option<(MeetingSource,
         "com.hnc.Discord" => (MeetingSource::Discord, "Discord call"),
         "org.whispersystems.signal-desktop" => (MeetingSource::Signal, "Signal call"),
         "ru.keepcoder.Telegram" => (MeetingSource::Telegram, "Telegram call"),
+        "me.paolino.fastsapp" => (MeetingSource::ZapFast, "ZapFast call"),
         "com.tencent.xinWeChat" => (MeetingSource::WeChat, "WeChat call"),
         "jp.naver.line.mac" => (MeetingSource::Line, "LINE call"),
         "com.webex.meetingmanager" => (MeetingSource::Webex, "Webex meeting"),
@@ -1120,6 +1124,14 @@ mod tests {
                 "com.kakao.KakaoTalkMac",
                 "KakaoTalk",
                 "KakaoTalk call",
+                BROWSER_STABLE_FOR,
+            ),
+            (
+                "me.paolino.fastsapp",
+                MeetingSource::ZapFast,
+                "me.paolino.fastsapp",
+                "ZapFast",
+                "ZapFast call",
                 BROWSER_STABLE_FOR,
             ),
             (

@@ -1239,6 +1239,13 @@ mod tests {
                 BROWSER_STABLE_FOR,
             ),
             (
+                "me.paolino.fastsapp",
+                MeetingSource::ZapFast,
+                "me.paolino.fastsapp",
+                "ZapFast call",
+                BROWSER_STABLE_FOR,
+            ),
+            (
                 "com.tencent.xinWeChat",
                 MeetingSource::WeChat,
                 "com.tencent.xinWeChat",
